@@ -1,0 +1,3 @@
+'''
+    Handles the database (CRUD)
+'''
